@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clube do Estudante</title>
+
+<style>
+
+/* =======================
+   RESET BÁSICO
+======================= */
+*{
+    box-sizing:border-box;
+}
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#4B006E;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    color:white;
+}
+
+/* =======================
+   LOGO SUPERIOR
+======================= */
+.logo-top{
+    margin-top:60px;
+    text-align:center;
+}
+
+.logo-top img{
+    width:260px;
+    max-width:90%;
+    height:auto;
+}
+
+/* =======================
+   CARTEIRINHA
+======================= */
+.card-container{
+    margin-top:40px;
+    width:380px;
+    max-width:95vw; /* faz caber no celular */
+    padding:16px 18px 18px 18px;
+    border-radius:4px;
+    position:relative;
+    color:white;
+
+    background:
+        repeating-linear-gradient(
+            0deg,
+            #0a0a0a,
+            #0a0a0a 6px,
+            #111 7px
+        );
+
+    box-shadow:0 8px 25px rgba(0,0,0,0.6);
+}
+
+/* =======================
+   HEADER DA CARTEIRA
+======================= */
+.card-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:12px;
+}
+
+.card-header img{
+    height:30px;
+    width:auto;
+}
+
+/* =======================
+   DADOS DO ESTUDANTE
+======================= */
+.student-info{
+    display:flex;
+    gap:12px;
+}
+
+.student-photo{
+    width:85px;
+    height:110px;
+    background:url('images/foto.jpg') center/cover no-repeat;
+    border-radius:2px;
+    flex-shrink:0;
+}
+
+.student-data{
+    font-size:11.5px;
+    line-height:1.45;
+}
+
+.student-data strong{
+    font-size:12.5px;
+}
+
+/* =======================
+   VALIDADE
+======================= */
+.validade{
+    position:absolute;
+    bottom:12px;
+    right:16px;
+    font-size:13px;
+}
+
+.validade span{
+    color:#C700FF;
+    font-weight:bold;
+}
+
+/* =======================
+   QR CODE
+======================= */
+.qr-section{
+    margin-top:40px;
+    text-align:center;
+    width:100%;
+}
+
+.qr-section h2{
+    font-weight:normal;
+    margin-bottom:10px;
+}
+
+.qr-section img{
+    max-width:80vw; /* adapta ao celular */
+    height:auto;
+}
+
+/* =======================
+   AJUSTE EXTRA MOBILE
+======================= */
+@media(max-width:420px){
+    .card-container{
+        padding:14px;
+    }
+
+    .student-data{
+        font-size:11px;
+    }
+
+    .student-data strong{
+        font-size:12px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="logo-top">
+    <img src="images/logo.svg" alt="Clube do Estudante">
+</div>
+
+<div class="card-container">
+
+    <div class="card-header">
+        <img src="images/sne.png" alt="SNE">
+        <img src="images/clube.png" alt="Clube do Estudante">
+    </div>
+
+    <div class="student-info">
+        <div class="student-photo"></div>
+
+        <div class="student-data">
+            <strong>Noili Ferreira</strong><br>
+            CPF: 097.598.704-60<br>
+            RG: 396265686<br>
+            DATA NASC.: 17/09/1991<br>
+            UNIP<br>
+            Gestão de tecnologia da informação<br>
+            Graduação<br>
+            MATRÍCULA: N568127<br>
+            CÓD. USO:<br>
+            3ChO5WnVDjz4IaEP6L035
+        </div>
+    </div>
+
+    <div class="validade">
+        <span>Val:</span> 12/2026
+    </div>
+
+</div>
+
+<div class="qr-section">
+    <h2>QRCode de validação:</h2>
+    <img src="images/qr.png" alt="QR Code">
+</div>
+
+</body>
+</html>
